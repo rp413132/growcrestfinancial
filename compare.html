@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Compare Health Plans | Growcrest Financial Consultants LLP</title>
+<meta name="description" content="Compare health insurance plans from Care Health Insurance, Niva Bupa and Star Health Insurance side by side with Growcrest Financial Consultants LLP.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Public+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JMSQR84BKS"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+gtag("js",new Date());gtag("config","G-JMSQR84BKS");
+</script>
+<style>
+
+html{color-scheme:light}body{margin:0}[hidden]{display:none!important}img{max-width:100%}
+/* Layout: sticky header, hero with headline left and a working EMI calculator right, loan and insurance grids, real 4-step process, enquiry form, FAQ. */
+:root{
+  --bg:#F2F5F7; --surface:#FFFFFF; --ink:#0E1B2C; --muted:#566575; --line:#D7DFE6;
+  --brand:#0B6E5B; --brand-ink:#FFFFFF; --soft:#E1F0EB; --mark:#F2B233; --mark-ink:#3A2A00; --danger:#B3261E;
+  --f-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --f-body:"Public Sans","Segoe UI",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0A121C; --surface:#121D2A; --ink:#E8EEF3; --muted:#9AA9B8; --line:#233243;
+    --brand:#3CC9A5; --brand-ink:#06201A; --soft:#10302B; --mark:#F2B233; --mark-ink:#2B1F00; --danger:#FF8A80;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0A121C; --surface:#121D2A; --ink:#E8EEF3; --muted:#9AA9B8; --line:#233243;
+  --brand:#3CC9A5; --brand-ink:#06201A; --soft:#10302B; --mark:#F2B233; --mark-ink:#2B1F00; --danger:#FF8A80;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.6;padding-block:0}
+h1,h2,h3{font-family:var(--f-display);line-height:1.1;margin:0;text-wrap:balance;letter-spacing:-0.01em}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
+.wrap{max-width:1120px;margin-inline:auto;padding-inline:16px}
+.eyebrow{font-family:var(--f-mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--brand)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:8px;border:1.5px solid var(--brand);background:var(--brand);color:var(--brand-ink);font:600 15px var(--f-body);text-decoration:none;cursor:pointer}
+.btn:hover{filter:brightness(1.08)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--brand)}
+.btn.small{min-height:38px;padding:0 14px;font-size:14px}
+
+/* header */
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;flex-wrap:wrap;padding-block:8px}
+.brand{font:800 20px var(--f-display);text-decoration:none;display:flex;align-items:center;gap:10px}
+.brand i{display:inline-block;width:22px;height:22px;border-radius:6px;background:var(--brand);position:relative}
+.brand i::after{content:"";position:absolute;right:-4px;bottom:-4px;width:12px;height:12px;border-radius:3px;background:var(--mark)}
+nav.links{display:flex;gap:4px 18px;flex-wrap:wrap;font-size:14.5px;font-weight:500}
+nav.links a{text-decoration:none;color:var(--muted);padding:6px 0}
+nav.links a:hover{color:var(--ink)}
+
+/* hero */
+.hero{padding-block:48px 56px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:start}
+.hero h1{font-size:clamp(34px,5.4vw,58px);font-weight:800;margin-top:14px}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 62%,var(--mark) 62%,var(--mark) 92%,transparent 92%)}
+.hero .lead{margin-top:18px;max-width:52ch;color:var(--muted);font-size:17px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:34px;padding-top:22px;border-top:1px solid var(--line)}
+.facts b{display:block;font:700 17px var(--f-display)}
+.facts span{font-size:13.5px;color:var(--muted)}
+
+/* calculator */
+.calc{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px;min-width:0}
+.calc h2{font-size:20px}
+.calc .sub{font-size:13.5px;color:var(--muted);margin-top:4px}
+.field{margin-top:18px}
+.field .row{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.field label{font-size:14px;font-weight:600}
+.field output{font-family:var(--f-mono);font-size:14px;color:var(--brand);text-align:right}
+input[type=range]{width:100%;margin:8px 0 0;accent-color:var(--brand);height:28px}
+.emi{margin-top:22px;padding:16px;border-radius:10px;background:var(--soft)}
+.emi small{font-size:13px;color:var(--muted)}
+.emi .big{font:800 clamp(30px,5vw,40px) var(--f-display);font-variant-numeric:tabular-nums;color:var(--ink)}
+.split{display:flex;height:10px;border-radius:5px;overflow:hidden;margin-top:12px;background:var(--line)}
+.split span{display:block;height:100%}
+.split .p{background:var(--brand)}
+.split .i{background:var(--mark)}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px;margin-top:12px;font-size:13px}
+.legend div{display:flex;flex-direction:column;min-width:0}
+.legend b{font-family:var(--f-mono);font-size:14px;font-weight:500;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.legend .k{display:flex;align-items:center;gap:6px;flex-direction:row;color:var(--muted)}
+.dot{width:10px;height:10px;border-radius:3px;display:inline-block}
+.note{font-size:12.5px;color:var(--muted);margin-top:14px}
+
+/* sections */
+section.block{padding-block:56px;border-top:1px solid var(--line)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+.head h2{font-size:clamp(26px,3.6vw,38px);font-weight:800;margin-top:8px}
+.head p{color:var(--muted);max-width:46ch}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.card h3{font-size:19px}
+.card p{font-size:14.5px;color:var(--muted);flex:1}
+.card .tag{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand)}
+.card .btn{align-self:flex-start;margin-top:8px}
+.card.any{background:var(--soft);border-style:dashed}
+.card.feat{border-color:var(--brand);background:var(--soft)}
+.card.feat .tag::after{content:" \00b7 portability"}
+#insGrid .any{grid-column:1/-1}
+
+/* partners */
+.partners{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;padding:18px 20px;background:var(--surface);border:1px solid var(--line);border-radius:12px;margin-top:22px}
+.partners span.l{font-size:13.5px;color:var(--muted)}
+.partners b{font:700 17px var(--f-display)}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:s;padding-top:16px;border-top:3px solid var(--brand);min-width:0}
+.steps li::before{content:"Step " counter(s);font-family:var(--f-mono);font-size:12px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.steps h3{font-size:19px;margin:6px 0}
+.steps p{font-size:14.5px;color:var(--muted)}
+
+/* form */
+.apply{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}
+.apply .side p{color:var(--muted);margin-top:14px;max-width:44ch}
+.apply .side ul{margin:18px 0 0;padding-left:18px;color:var(--muted);font-size:14.5px}
+.apply .side li{margin-bottom:6px}
+.side .direct{margin-top:18px;font-size:14.5px}
+.side .direct a{color:var(--brand);font-weight:600}
+form.enq{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px;display:grid;grid-template-columns:1fr 1fr;gap:16px;min-width:0}
+form.enq .full{grid-column:1/-1}
+form.enq label{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+form.enq input,form.enq select,form.enq textarea{width:100%;min-height:46px;padding:10px 12px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:400 15px var(--f-body)}
+form.enq textarea{min-height:84px;resize:vertical}
+form.enq input:focus,form.enq select:focus,form.enq textarea:focus{border-color:var(--brand)}
+.err{display:none;color:var(--danger);font-size:13px;margin-top:4px}
+.bad .err{display:block}
+.bad input{border-color:var(--danger)}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.seg input{position:absolute;opacity:0;width:1px;height:1px;min-height:0}
+.seg label{display:flex;align-items:center;justify-content:center;min-height:46px;margin:0;border:1.5px solid var(--line);border-radius:8px;cursor:pointer;background:var(--bg)}
+.seg input:checked+label{border-color:var(--brand);background:var(--soft);color:var(--ink)}
+.seg input:focus-visible+label{outline:3px solid var(--mark);outline-offset:2px}
+.port{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:16px;border:1.5px dashed var(--brand);border-radius:10px;background:var(--soft)}
+.port .hd{grid-column:1/-1;font-size:13.5px;color:var(--muted)}
+.port .hd b{color:var(--ink)}
+.result{display:none;grid-column:1/-1;border:1.5px solid var(--brand);background:var(--soft);border-radius:10px;padding:16px}
+.result.on{display:block}
+.result h3{font-size:18px}
+.result pre{white-space:pre-wrap;overflow-wrap:anywhere;font:400 13.5px/1.6 var(--f-mono);margin:10px 0;padding:12px;background:var(--surface);border-radius:8px;border:1px solid var(--line)}
+.result p{font-size:13.5px;color:var(--muted)}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+
+.check{display:flex;gap:10px;align-items:flex-start}
+.check input{width:20px;height:20px;min-height:0;margin-top:3px;flex:none;accent-color:var(--brand)}
+.check label{font-weight:400;font-size:13.5px;color:var(--muted);margin:0}
+.status{font-size:14px;color:var(--muted);min-height:1.2em}
+.status.bad{color:var(--danger)}
+.people{display:grid;grid-template-columns:1.4fr 1fr;gap:16px}
+.person{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;gap:16px;min-width:0}
+.person > div:last-child{min-width:0}
+.av{flex:none;width:56px;height:56px;border-radius:50%;background:var(--brand);color:var(--brand-ink);display:grid;place-items:center;font:800 18px var(--f-display)}
+.av.alt{background:var(--mark);color:var(--mark-ink)}
+.person h3{font-size:21px}
+.person .role{font-family:var(--f-mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand);margin:4px 0 10px}
+.person p:not(.role){font-size:15px;color:var(--muted)}
+.office{margin-top:16px;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between;padding:18px 20px;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.office .addr{font:700 18px var(--f-display);margin-top:4px}
+@media (max-width:900px){.people{grid-template-columns:1fr}}
+@media (max-width:560px){.person{flex-direction:column}}
+/* faq */
+details{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:0 18px;margin-bottom:10px}
+summary{cursor:pointer;list-style:none;padding:16px 0;font:700 17px var(--f-display);display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--f-mono);color:var(--brand)}
+details[open] summary::after{content:"\2212"}
+details p{padding-bottom:16px;color:var(--muted);font-size:15px;max-width:70ch}
+
+footer{border-top:1px solid var(--line);padding-block:32px 40px;font-size:13.5px;color:var(--muted)}
+footer .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:24px}
+footer b{color:var(--ink)}
+.mono{font-family:var(--f-mono);overflow-wrap:anywhere}
+
+@media (max-width:900px){
+  .hero .wrap,.apply,footer .wrap{grid-template-columns:1fr}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:560px){
+  .grid,.steps{grid-template-columns:1fr}
+  form.enq,.port{grid-template-columns:1fr}
+  .facts{grid-template-columns:1fr 1fr 1fr;gap:10px}
+  .hero{padding-block:32px 40px}
+  nav.links{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+html{scroll-behavior:smooth}
+section[id],.hero{scroll-margin-top:72px}
+
+
+/* compare page */
+.phead{padding-block:44px 8px}
+.phead h1{font-size:clamp(30px,4.6vw,48px);font-weight:800;margin-top:12px;max-width:20ch}
+.phead .lead{margin-top:14px;max-width:60ch;color:var(--muted);font-size:17px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chip{min-height:40px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font:500 14px var(--f-body);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:var(--brand-ink)}
+.chip:hover{border-color:var(--brand)}
+.plan{gap:10px}
+.plan .ins{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--brand)}
+.plan dl{margin:0;display:grid;gap:8px}
+.plan dl div{display:flex;justify-content:space-between;gap:12px;font-size:14px;border-top:1px solid var(--line);padding-top:8px}
+.plan dt{color:var(--muted)}
+.plan dd{margin:0;text-align:right;font-weight:600;min-width:0;overflow-wrap:anywhere}
+.plan .ask{font-size:14.5px;color:var(--muted);flex:1}
+.plan .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
+.plan .pick{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;margin:0;cursor:pointer}
+.plan .pick input{width:20px;height:20px;accent-color:var(--brand)}
+.plan.sel{border-color:var(--brand);background:var(--soft)}
+.status{font-size:14px;color:var(--muted);min-height:1.4em;margin-top:12px}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.tbl table{border-collapse:collapse;width:100%;min-width:560px}
+.tbl th,.tbl td{padding:14px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);font-size:14.5px}
+.tbl thead th{font:700 17px var(--f-display);background:var(--soft)}
+.tbl thead th small{display:block;font:500 11.5px var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--brand);margin-bottom:4px}
+.tbl tbody th{color:var(--muted);font-weight:500;width:30%}
+.tbl tbody tr:last-child th,.tbl tbody tr:last-child td{border-bottom:0}
+.tbl .na{color:var(--muted)}
+.empty{padding:22px;border:1.5px dashed var(--line);border-radius:12px;color:var(--muted)}
+.tips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;list-style:none;padding:0;margin:0}
+.tips li{border-top:3px solid var(--brand);padding-top:12px;min-width:0}
+.tips h3{font-size:18px;margin-bottom:6px}
+.tips p{font-size:14.5px;color:var(--muted)}
+.portbar{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between;padding:20px;border:1.5px dashed var(--brand);border-radius:12px;background:var(--soft)}
+.portbar h3{font-size:20px}
+.portbar p{color:var(--muted);font-size:14.5px;margin-top:4px;max-width:56ch}
+.fine{font-size:12.5px;color:var(--muted);margin-top:16px;max-width:80ch}
+@media (max-width:900px){.tips{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.tips{grid-template-columns:1fr}.phead{padding-block:28px 4px}}
+</style>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0B6E5B">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>.brand img{display:block;width:36px;height:36px;border-radius:8px}</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="icon-192.png" alt="" width="36" height="36">Growcrest</a>
+    <nav class="links" aria-label="Main">
+      <a href="index.html#loans">Loans</a>
+      <a href="index.html#insurance">Insurance</a>
+      <a href="compare.html" aria-current="page" style="color:var(--ink)">Compare plans</a>
+      <a href="index.html#about">About</a>
+    </nav>
+    <a class="btn small" href="index.html#apply">Enquire now</a>
+  </div>
+</header>
+
+<main>
+  <div class="phead">
+    <div class="wrap">
+      <p class="eyebrow">Health insurance</p>
+      <h1>Compare health plans side by side</h1>
+      <p class="lead">Pick up to three plans from our partner insurers and see them in one table. Premium depends on your age, city and sum insured, so ask us for an exact quote.</p>
+      <div class="chips" id="chips" role="group" aria-label="Filter by insurer"></div>
+    </div>
+  </div>
+
+  <section class="block" style="border-top:0;padding-block:28px 40px">
+    <div class="wrap">
+      <div class="grid" id="planGrid"></div>
+      <p class="status" id="status" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section class="block" id="table" style="padding-block:40px">
+    <div class="wrap">
+      <div class="head">
+        <div><p class="eyebrow">Side by side</p><h2>Your selected plans</h2></div>
+        <p>Tick "Compare" on up to three plans above.</p>
+      </div>
+      <div id="cmp"></div>
+      <p class="fine">Plan details change from time to time. Our team will confirm current benefits and the exact premium before you buy. Always read the policy wording.</p>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="head">
+        <div><p class="eyebrow">Before you buy</p><h2>Six things to check in any health plan</h2></div>
+        <p>Rules differ by plan. Ask for the policy wording and look at these first.</p>
+      </div>
+      <ul class="tips">
+        <li><h3>Waiting periods</h3><p>Pre-existing conditions and some illnesses are usually covered only after a waiting period. Check how long it is.</p></li>
+        <li><h3>Room rent limit</h3><p>In many policies a cap on room rent can also reduce the rest of your claim. A plan with no cap is simpler.</p></li>
+        <li><h3>Co-payment</h3><p>Some plans make you pay a fixed share of every claim. Check if the plan has one and when it applies.</p></li>
+        <li><h3>Sub-limits</h3><p>Some treatments have their own lower cap, even when your sum insured is high. Ask which ones.</p></li>
+        <li><h3>Restore or reset benefit</h3><p>This refills your sum insured after a claim. Check when it applies and for which illnesses.</p></li>
+        <li><h3>Cashless network</h3><p>Make sure hospitals near your home and office are in the insurer's cashless network.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block" style="padding-block:40px 56px">
+    <div class="wrap">
+      <div class="portbar">
+        <div>
+          <h3>Already have a health policy?</h3>
+          <p>You can port it to a new insurer. Credit for the waiting period you have already served carries over, subject to the new insurer's approval. Enquire well before renewal.</p>
+        </div>
+        <a class="btn" href="index.html?plan=Health%20Insurance%20Port#apply">Ask about porting</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <b>Growcrest Financial Consultants LLP</b><br>
+      Guidance on loans and insurance. Benefits, premiums and terms are set by the insurer.<br>
+      Insurance is the subject matter of solicitation.
+    </div>
+    <div>
+      Office: H Block 133, Sector 63, Noida<br>
+      Phone / WhatsApp: <span class="mono">8802769606</span><br>
+      Email: <span class="mono">rp413132@hotmail.com</span><br>
+      Licence / registration number: <span class="mono">add yours here</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  /* ------------------------------------------------------------------
+     PLAN DATA. Fill each empty "" from the insurer's official brochure
+     or policy wording. Empty fields show as "Ask our team" on the page.
+     To add a plan, copy one block and change the id.
+     ------------------------------------------------------------------ */
+  var PLANS=[
+    {id:"care-supreme",insurer:"Care Health Insurance",name:"Care Supreme",
+     sumInsured:"",entryAge:"",pedWait:"",roomRent:"",restore:"",ncb:"",network:"",brochure:""},
+    {id:"niva-reassure",insurer:"Niva Bupa",name:"ReAssure 2.0",
+     sumInsured:"",entryAge:"",pedWait:"",roomRent:"",restore:"",ncb:"",network:"",brochure:""},
+    {id:"star-comprehensive",insurer:"Star Health Insurance",name:"Star Comprehensive Insurance Policy",
+     sumInsured:"",entryAge:"",pedWait:"",roomRent:"",restore:"",ncb:"",network:"",brochure:""}
+  ];
+  var ROWS=[
+    ["sumInsured","Sum insured options"],
+    ["entryAge","Entry age"],
+    ["pedWait","Pre-existing disease waiting period"],
+    ["roomRent","Room rent limit"],
+    ["restore","Restore or reset benefit"],
+    ["ncb","No-claim bonus"],
+    ["network","Cashless network"]
+  ];
+  var MAX=3,filter="All",picked=["care-supreme","niva-reassure"];
+
+  function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;")}
+  function byId(id){for(var i=0;i<PLANS.length;i++)if(PLANS[i].id===id)return PLANS[i]}
+  function quoteHref(p){return "index.html?plan="+encodeURIComponent(p.insurer+" "+p.name)+"#apply"}
+  function safeUrl(u){return /^https:\/\//.test(u)?u:""}
+
+  /* filter chips */
+  var insurers=["All"];
+  PLANS.forEach(function(p){if(insurers.indexOf(p.insurer)<0)insurers.push(p.insurer)});
+  var chips=document.getElementById("chips");
+  chips.innerHTML=insurers.map(function(n){
+    return '<button type="button" class="chip" data-f="'+esc(n)+'" aria-pressed="'+(n===filter)+'">'+esc(n)+'</button>';
+  }).join("");
+  chips.addEventListener("click",function(e){
+    var b=e.target.closest("button[data-f]");if(!b)return;
+    filter=b.getAttribute("data-f");
+    Array.prototype.forEach.call(chips.querySelectorAll("button"),function(x){x.setAttribute("aria-pressed",String(x===b))});
+    renderCards();
+  });
+
+  function renderCards(){
+    var h="";
+    PLANS.forEach(function(p){
+      if(filter!=="All"&&p.insurer!==filter)return;
+      var facts=ROWS.filter(function(r){return p[r[0]]}).slice(0,3);
+      var body=facts.length
+        ?'<dl>'+facts.map(function(r){return '<div><dt>'+esc(r[1])+'</dt><dd>'+esc(p[r[0]])+'</dd></div>'}).join("")+'</dl>'
+        :'<p class="ask">Ask our team for the key benefits and the premium for your age and city.</p>';
+      var on=picked.indexOf(p.id)>=0;
+      var br=safeUrl(p.brochure);
+      h+='<article class="card plan'+(on?' sel':'')+'">'+
+        '<span class="ins">'+esc(p.insurer)+'</span><h3>'+esc(p.name)+'</h3>'+body+
+        '<div class="row">'+
+          '<label class="pick"><input type="checkbox" data-id="'+esc(p.id)+'"'+(on?' checked':'')+'> Compare</label>'+
+          '<a class="btn small" href="'+quoteHref(p)+'">Get a quote</a>'+
+          (br?'<a class="btn ghost small" href="'+esc(br)+'" target="_blank" rel="noopener">Brochure</a>':'')+
+        '</div></article>';
+    });
+    document.getElementById("planGrid").innerHTML=h||'<p class="empty">No plans for this insurer yet.</p>';
+  }
+
+  document.getElementById("planGrid").addEventListener("change",function(e){
+    var c=e.target;if(!c.matches||!c.matches("input[data-id]"))return;
+    var id=c.getAttribute("data-id"),st=document.getElementById("status");
+    if(c.checked){
+      if(picked.length>=MAX){c.checked=false;st.textContent="You can compare up to "+MAX+" plans. Untick one first.";return}
+      picked.push(id);
+    }else{picked=picked.filter(function(x){return x!==id})}
+    st.textContent="";
+    renderCards();renderTable();
+    if(window.gtag)gtag("event","compare_plans",{count:picked.length});
+  });
+
+  function renderTable(){
+    var box=document.getElementById("cmp");
+    var sel=picked.map(byId).filter(Boolean);
+    if(sel.length<2){box.innerHTML='<p class="empty">Tick at least two plans above to compare them.</p>';return}
+    var rows=ROWS.filter(function(r){return sel.some(function(p){return p[r[0]]})});
+    if(!rows.length){
+      box.innerHTML='<div class="empty">We are adding the plan details. Our team will take you through the exact benefits and premium of these plans on a call. <a href="index.html#apply" style="color:var(--brand);font-weight:600">Send an enquiry</a></div>';
+      return;
+    }
+    var h='<div class="tbl"><table><thead><tr><th scope="col"><span class="sr" style="position:absolute;left:-9999px">Feature</span></th>'+
+      sel.map(function(p){return '<th scope="col"><small>'+esc(p.insurer)+'</small>'+esc(p.name)+'</th>'}).join("")+'</tr></thead><tbody>';
+    rows.forEach(function(r){
+      h+='<tr><th scope="row">'+esc(r[1])+'</th>'+sel.map(function(p){
+        return p[r[0]]?'<td>'+esc(p[r[0]])+'</td>':'<td class="na">Ask our team</td>';
+      }).join("")+'</tr>';
+    });
+    h+='<tr><th scope="row">Premium</th>'+sel.map(function(p){return '<td><a href="'+quoteHref(p)+'" style="color:var(--brand);font-weight:600">Get exact quote</a></td>'}).join("")+'</tr>';
+    h+='</tbody></table></div>';
+    box.innerHTML=h;
+  }
+
+  renderCards();renderTable();
+})();
+</script>
+<script>if("serviceWorker"in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){})})}</script>
+</body>
+</html>
