@@ -1,0 +1,10 @@
+# The site is static HTML served from the repository root, with
+# Netlify Functions in netlify/functions. These settings override the
+# Base directory / build command / publish directory set in the UI.
+[build]
+  base = "/"
+  command = ""
+  publish = "/"
+
+[functions]
+  directory = "netlify/functions"
