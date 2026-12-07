@@ -1,10 +1,12 @@
 # The site is static HTML served from the repository root, with
 # Netlify Functions in netlify/functions. These settings override the
 # Base directory / build command / publish directory set in the UI.
+# The command must be non-empty: an empty string falls back to the UI
+# build command ("make all"), which fails because there is no Makefile.
 [build]
   base = "/"
-  command = ""
-  publish = "/"
+  command = "echo 'No build step: static site served from the repo root'"
+  publish = "."
 
 [functions]
   directory = "netlify/functions"
