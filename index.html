@@ -194,6 +194,8 @@ html{scroll-behavior:smooth}
 section[id],.hero{scroll-margin-top:72px}
 </style>
 
+<script>/* Identity invite / password-reset links land on the home page: send them to the CRM */
+if(/(invite_token|recovery_token|confirmation_token)=/.test(location.hash))location.replace("/crm/"+location.hash);</script>
 <!-- 2) Visitor statistics: create a free Google Analytics 4 property, then replace G-JMSQR84BKS (both places) with your Measurement ID -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-JMSQR84BKS"></script>
 <script>
@@ -445,7 +447,8 @@ gtag("js",new Date());gtag("config","G-JMSQR84BKS");
       Office: H Block 133, Sector 63, Noida<br>
       Phone / WhatsApp: <span class="mono">8802769606</span><br>
       Email: <span class="mono">rp413132@hotmail.com</span><br>
-      Licence / registration number: <span class="mono">add yours here</span>
+      Licence / registration number: <span class="mono">add yours here</span><br>
+      <a href="/crm/">Team login</a>
     </div>
   </div>
 </footer>
@@ -583,12 +586,24 @@ gtag("js",new Date());gtag("config","G-JMSQR84BKS");
       }catch(x){}
     }
     btn.disabled=true;say("Sending...");
-    fetch("https://api.web3forms.com/submit",{
+    var g=function(id){return document.getElementById(id).value.trim()},port=isPort();
+    /* Save to the Growcrest CRM so the admin can assign it to an agent */
+    var crm=fetch("/api/leads",{
+      method:"POST",
+      headers:{"Content-Type":"application/json"},
+      body:JSON.stringify({kind:k0,item:sub.value,name:name,mobile:mob,city:city,amount:need,details:msg,
+        portInsurer:port?g("pIns"):"",portSumInsured:port?g("pSum"):"",portRenewal:port?g("pRen"):"",portMembers:port?g("pMem"):"",
+        hp:document.getElementById("hp").value})
+    }).then(function(res){if(!res.ok)throw new Error("crm");return true});
+    /* Email notification */
+    var mail=fetch("https://api.web3forms.com/submit",{
       method:"POST",
       headers:{"Content-Type":"application/json","Accept":"application/json"},
       body:JSON.stringify({access_key:WEB3FORMS_KEY,subject:"New enquiry: "+kind()+" - "+sub.value,from_name:"Growcrest website",name:name,phone:mob,message:text})
-    }).then(function(res){return res.json()}).then(function(d){
-      if(!d.success)throw new Error("failed");
+    }).then(function(res){return res.json()}).then(function(d){if(!d.success)throw new Error("failed");return true});
+    var ok=function(p){return p.then(function(){return true},function(){return false})};
+    Promise.all([ok(crm),ok(mail)]).then(function(sent){
+      if(!sent[0]&&!sent[1])throw new Error("failed");
       document.getElementById("sum").textContent=text;
       document.getElementById("wa").href="https://wa.me/918802769606?text="+encodeURIComponent(text);
       r.classList.add("on");
